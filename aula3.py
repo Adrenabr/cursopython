@@ -1,0 +1,6 @@
+print(1234)
+print('Python know what it is.')
+print('And here i\'m using a escape character')
+print(r'Now i\'m using this to show the escape character, don\'t do it at home.')
+print('Do this "instead"')
+print("See? That's how I'm using those characteres.")
